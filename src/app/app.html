@@ -1,0 +1,19 @@
+<div id="bgBlack">
+<app-header/>
+
+@for (clientData of clientsData; track clientData.id) {
+
+<app-client [name]="clientData.name" [address]="clientData.address" [phone]="clientData.phone" [id]="clientData.id" (select)="getSelectedClient($event)"/>
+
+}
+
+
+
+@if(userId){
+<app-demands [idClient]="userId.id" [name]="userId.name"/>
+}
+@else {
+   <p id="fallback">Choose a client</p>
+}
+
+</div>

@@ -1,0 +1,12 @@
+
+<section>
+    <div>
+        <h2>{{name}}</h2>
+    </div>
+
+@for (product of filtredDemande; track product.idDemande) {
+<app-demand [product]="product.product" [time]="product.time" [idDemande]="product.idDemande" (deliver)="delivred($event)"></app-demand>
+}
+
+
+</section>

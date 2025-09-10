@@ -1,0 +1,8 @@
+<h1>Dashbord for dairy distributor</h1>
+
+@if (idAddingClient){
+<app-new-client (close)="onCancelAddClient()" (add)="onAddClient($event)"/>
+}
+<div>
+<button (click)="onStartAddClient()">Add client</button>
+</div>
